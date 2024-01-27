@@ -1,5 +1,3 @@
-# Getting started with WiRL Client
-
 ## Introduction to WiRLClient
 
 Often WiRL is used only as a library to write ReST APIs. But since the first versions there is a module for creating ReST clients that can adapt to servers written with **any technology**. WiRL tries to simplify the use of this part of the library using the **same concepts of server development** also for the client part. In fact, many classes present on the server are presented in a similar way on the client:

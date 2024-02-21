@@ -23,8 +23,7 @@ Every class decorated with the `[Path]` attribute and registered in the `TWiRLRe
 The key features of WiRL are:
 
 - [Easy server configuration](Configuration)
-- [Resource matching](Resource-matching)
-- [Handling parameters](Handling-Parameters)
+- [Writing your first resource](Writing-your-first-resource)
 - [Content negotiation](MessageBody)
 - [Entity persistence](Entity-Persistence)
 - [Filters](Filters)

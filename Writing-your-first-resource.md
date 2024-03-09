@@ -279,3 +279,25 @@ GET /user?id=1,2,3,4
 ```
 
 The object will be instantiated by passing the string `1,2,3,4` to the constructor parameter.
+
+## Registration
+
+Finally we need to register the class that implements the resource inside the **resource registry**. This is usually done in the *initialization* section of the *unit* where the class is defined.
+
+For the `TUserResource` class we need the following code:
+
+```pascal
+initialization
+   TWiRLResourceRegistry.Instance.RegisterResource<TUserResource>;
+```
+
+Now, when *WiRL* needs the `TUserResource` is able to create an instance using a parameterless constructor. If the class does not have a parameterless constructor, we have to provide an anonymous method that can instantiate the object:
+
+```pascal
+   TWiRLResourceRegistry.Instance.RegisterResource<TUserResource>(
+     function: TObject
+     begin
+       Result := TUserResource.Create(...);
+     end
+   );
+```
